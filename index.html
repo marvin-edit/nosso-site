@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Garcia Marvin TV Oficial</title>
+<meta name="description" content="Notícias, vídeos virais, lançamentos do Dj Garcia Marvin e chat ao vivo com a comunidade.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="top"><div class="bar">
+  <a class="logo" href="#"><b>GM</b>Garcia Marvin TV</a>
+  <nav aria-label="Principal">
+    <a href="#noticias">Notícias</a><a href="#todas" data-c="viral">Viral</a><a href="#todas" data-c="popular">Mais popular</a>
+    <a class="mus" href="#lancamentos">Lançamentos</a><a href="#chat">Chat</a>
+  </nav>
+  <a class="live" href="#chat">Chat ao vivo</a>
+</div></header>
+<main>
+<section class="wrap hero" id="noticias"><article id="lead"></article><ol id="side"></ol></section>
+<section class="wrap" id="todas">
+  <div class="tabs" role="group" aria-label="Filtrar">
+    <button data-c="all" aria-pressed="true">Tudo</button><button data-c="noticias" aria-pressed="false">Notícias</button>
+    <button data-c="viral" aria-pressed="false">Viral</button><button data-c="popular" aria-pressed="false">Mais popular</button>
+  </div>
+  <div id="grid" class="grid"></div>
+</section>
+<section class="music" id="lancamentos"><div class="wrap">
+  <h2>Lançamentos do Dj Garcia Marvin</h2>
+  <p class="sub">Compra as músicas novas por Multicaixa Express, em Angola e no mundo.</p>
+  <div id="releases" class="grid"></div>
+</div></section>
+<section class="wrap chat" id="chat">
+  <div><h2>Chat ao vivo</h2><p class="sub">Conversa com a comunidade. Respeita todos.</p></div>
+  <div class="box"><div id="msgs" aria-live="polite"></div>
+    <form id="cf"><input id="nick" placeholder="O teu nome" maxlength="20" required autocomplete="nickname">
+    <input id="txt" placeholder="Escreve uma mensagem" maxlength="300" required autocomplete="off"><button>Enviar</button></form>
+  </div>
+</section>
+</main>
+<footer><div class="wrap">
+  <p><b>Garcia Marvin TV Oficial</b></p>
+  <p class="links"><a href="https://www.youtube.com/@Marvin_EST%C3%9ADIO" target="_blank" rel="noopener">Canal Garcia Marvin TV</a>
+  <a href="https://www.youtube.com/@Dj_Garcia_Marvin" target="_blank" rel="noopener">Canal Dj Garcia Marvin</a>
+  <a href="/go/whatsapp" target="_blank" rel="noopener">Falar no WhatsApp</a><a href="/go/email">Email de apoio</a></p>
+</div></footer>
+<dialog id="buy"><form id="of" method="dialog">
+  <h3 id="bt"></h3>
+  <label>Nome<input name="name" required maxlength="60"></label>
+  <label>O teu WhatsApp ou email<input name="contact" required maxlength="80"></label>
+  <label>País<select name="country"><option value="AO">Angola</option><option value="XX">Outro país</option></select></label>
+  <input type="hidden" name="id">
+  <p id="res" aria-live="polite"></p>
+  <div class="act"><button type="button" id="cl">Fechar</button><button id="go">Gerar pagamento</button></div>
+</form></dialog>
+<script src="js/app.js"></script>
+</body></html>
